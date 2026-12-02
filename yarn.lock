@@ -2777,7 +2777,7 @@ __metadata:
     clsx: "npm:^2.1.1"
     eslint: "npm:^10.15.0"
     eslint-config-next: "npm:^16.4.6"
-    lenis: "npm:^1.3.4"
+    lenis: "npm:^1.3.29"
     motion: "npm:^14.14.0"
     next: "npm:^16.4.6"
     postcss: "npm:^8"
@@ -3196,9 +3196,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lenis@npm:^1.3.4":
-  version: 1.3.27
-  resolution: "lenis@npm:1.3.27"
+"lenis@npm:^1.3.29":
+  version: 1.3.29
+  resolution: "lenis@npm:1.3.29"
   peerDependencies:
     "@nuxt/kit": ">=3.0.0"
     react: ">=17.0.0"
@@ -3210,7 +3210,7 @@ __metadata:
       optional: true
     vue:
       optional: true
-  checksum: 10c0/ce9dfc765727ef75f96433652bc02013e14e51dd0626b66c6ea26b367bb481931857585b1251c44498d89679961cf5232782c24bdfc04e06118adfceec6783d1
+  checksum: 10c0/eb41dd3de29ee481300e027c091ed4dfa893236dc767ae54ba872ea619d0827cd16ba504e478d99d6920079c424725ff0858ed59ddac093fbaf0c0493dbd60a2
   languageName: node
   linkType: hard
 
